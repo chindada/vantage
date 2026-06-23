@@ -1,0 +1,45 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Test & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Linters & type checkers
+.ruff_cache/
+.pyright/
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# forge-mcp run artifacts (also self-ignored via .harness/.gitignore)
+.harness/
+
+# Local-only scratch
+.local/
+.claude/
+.gemini/
+.vscode/
+.superpowers/
+.mcp.json
+.uv-cache/
